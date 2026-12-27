@@ -61,7 +61,7 @@ The global recruitment, Applicant Tracking System (ATS), and employee onboarding
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub Stars_Count (descending):
+Sorted by GitHub_Stars_Count (descending):
 
 - **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub Repo stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Fair-code self-hostable workflow automation engine (Enboarder/Rippling workflow alternative) orchestrating automated Slack welcome messages, buddy pairings, Jira/GitHub invites, and 30-60-90 day check-in nudges.
